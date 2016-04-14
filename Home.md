@@ -1,4 +1,4 @@
-本wiki仅供文档维护者阅读。
+本Wiki仅供文档维护者参考。
 
 1. [编译文档](https://github.com/gmt-china/GMT_docs/wiki/%E7%BC%96%E8%AF%91%E6%96%87%E6%A1%A3)
 2. [文档风格](https://github.com/gmt-china/GMT_Docs/wiki/%E6%96%87%E6%A1%A3%E9%A3%8E%E6%A0%BC)
