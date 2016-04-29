@@ -39,8 +39,9 @@
    以更新至GMT 5.2.2的最新版本。
 
 3. GMT每次提交的信息中包含版本号信息，类似
-
-      git-svn-id: svn://gmtserver.soest.hawaii.edu/gmt5/branches/5.2.2@16210
+   ~~~
+   git-svn-id: svn://gmtserver.soest.hawaii.edu/gmt5/branches/5.2.2@16210
+   ~~~
 
    其中 `16210` 相当于commit的ID。
 
